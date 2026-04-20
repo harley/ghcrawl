@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/qron/ghcrawl/internal/cli"
+	"github.com/harley/ghcrawl/internal/cli"
 )
 
 func main() {

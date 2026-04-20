@@ -1,4 +1,4 @@
-module github.com/qron/ghcrawl
+module github.com/harley/ghcrawl
 
 go 1.25.5
 

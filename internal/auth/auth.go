@@ -8,7 +8,7 @@ import (
 	"os/exec"
 	"strings"
 
-	"github.com/qron/ghcrawl/internal/config"
+	"github.com/harley/ghcrawl/internal/config"
 )
 
 type Result struct {

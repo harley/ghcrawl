@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/qron/ghcrawl/internal/config"
+	"github.com/harley/ghcrawl/internal/config"
 )
 
 func TestResolveIssueRepoSingleConfigured(t *testing.T) {

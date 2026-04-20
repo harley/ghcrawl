@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"time"
 
-	"github.com/qron/ghcrawl/internal/githubapi"
-	"github.com/qron/ghcrawl/internal/store"
+	"github.com/harley/ghcrawl/internal/githubapi"
+	"github.com/harley/ghcrawl/internal/store"
 )
 
 type Syncer struct {

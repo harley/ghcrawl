@@ -5,7 +5,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/qron/ghcrawl/internal/config"
+	"github.com/harley/ghcrawl/internal/config"
 )
 
 func TestResolveUsesEnvToken(t *testing.T) {

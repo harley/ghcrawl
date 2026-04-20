@@ -13,12 +13,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/qron/ghcrawl/internal/auth"
-	"github.com/qron/ghcrawl/internal/config"
-	"github.com/qron/ghcrawl/internal/discovery"
-	"github.com/qron/ghcrawl/internal/githubapi"
-	"github.com/qron/ghcrawl/internal/store"
-	"github.com/qron/ghcrawl/internal/syncer"
+	"github.com/harley/ghcrawl/internal/auth"
+	"github.com/harley/ghcrawl/internal/config"
+	"github.com/harley/ghcrawl/internal/discovery"
+	"github.com/harley/ghcrawl/internal/githubapi"
+	"github.com/harley/ghcrawl/internal/store"
+	"github.com/harley/ghcrawl/internal/syncer"
 )
 
 var version = "dev"
